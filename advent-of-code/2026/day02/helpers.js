@@ -12,7 +12,11 @@ export function buildDistance(pattern = "roygbv") {
   return distance;
 }
 
-export function calculateDistance(program, start = "r", distance = buildDistance()) {
+export function calculateDistance(
+  program,
+  start = "r",
+  distance = buildDistance(),
+) {
   const fullProgram = start + program;
   let total = 0;
 
